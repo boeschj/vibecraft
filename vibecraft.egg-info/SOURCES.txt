@@ -1,0 +1,8 @@
+pyproject.toml
+vibecraft/__init__.py
+vibecraft/server.py
+vibecraft.egg-info/PKG-INFO
+vibecraft.egg-info/SOURCES.txt
+vibecraft.egg-info/dependency_links.txt
+vibecraft.egg-info/requires.txt
+vibecraft.egg-info/top_level.txt

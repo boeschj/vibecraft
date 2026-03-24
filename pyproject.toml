@@ -1,0 +1,18 @@
+[project]
+name = "vibecraft"
+version = "0.1.0"
+description = "MCP server for Minecraft world editing via Amulet Map Editor"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.0.0",
+    "amulet-core==1.9.37",
+    "amulet-nbt==2.1.6",
+    "numpy==1.26.4",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["vibecraft*"]

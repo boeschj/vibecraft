@@ -1,0 +1,4 @@
+mcp>=1.0.0
+amulet-core==1.9.37
+amulet-nbt==2.1.6
+numpy==1.26.4
